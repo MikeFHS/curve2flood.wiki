@@ -5,7 +5,9 @@ First, let's talk inputs.
 # Curve2Flood Flood Inundation Map Inputs
 
 ## VDT Database or VDT Curvefile
-Curve2Flood currently accepts using the [Automated Rating Curve (ARC) tools](https://github.com/MikeFHS/automated-rating-curve) [VDT database](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs] or the [VDT Curvefile](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs). 
+Curve2Flood currently accepts using the [Automated Rating Curve (ARC) tools](https://github.com/MikeFHS/automated-rating-curve) [VDT database](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs) or the [VDT Curvefile](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs). 
+
+These files contain pre-computed hydraulic outputs that provide Curve2Flood a means to convert streamflow or discharge into water depth and top-width. 
 
 ## Streamflow
 
