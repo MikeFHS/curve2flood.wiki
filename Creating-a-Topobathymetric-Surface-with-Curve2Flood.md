@@ -16,8 +16,7 @@ Adding the command `BathyWaterMask` to your Curve2Flood input file and specifyin
 One way to create this binary water mask is to take a land cover dataset and convert it to the binary water mask by selecting all water values in the land cover dataset. 
 
 ## Discharge Based Mask
-Curve2Flood can internally create a boundary for our bathymetry by simulating inundation using a specified discharge dataset. This is done in the same way that Curve2Flood creates a flood inundation map. To do this, the user must specify a 'COMID_Flow_File'
-
+Curve2Flood can internally create a boundary for our bathymetry smoothing by simulating inundation using a specified discharge dataset. This is done in the same way that Curve2Flood creates a flood inundation map by working with the [Automated Rating Curve (ARC) tool](https://github.com/MikeFHS/automated-rating-curve). To do this, the user must specify a 'COMID_Flow_File' and a 'Print_VDT_Database' (a.k.a., [the ARC VDT Database](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs)) or 'Print_Curve_File' (a.k.a, [the ARC VDT Curvefile](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs)) that was generated using the DEM we are now utilizing with Curve2Flood. Optionally, we can also add a 'LU_Raster_SameRes' argument that take our ARC land cover raster and add land cover classified as water to the flood mask we are creating in Curve2Flood. The 'COMID_Flow_File' contains COMID/streamflow pairs that will be used to simulate the resulting flood inundation. 
 
 ## Specified Depth Mask
 
