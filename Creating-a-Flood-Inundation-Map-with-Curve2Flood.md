@@ -46,6 +46,8 @@ Optionally providing Curve2Flood the 'StrmShp_File' input in the Curve2Flood inp
 
 The 'OutFLD' argument specifies where the output flood inundation raster will be stored. the 'OutFLD' raster will contain raster cell values between 0 and 100 that correspond to the percentage of streamflows that inundated that raster cell. A polygon geopackage of the same name will also be output by Curve2Flood.
 
+Follum et al. (2022) provides a detailed overview of the process. 
+
 # References
 Follum, M. L., Vera, R., Tavakoly, A. A., & Gutenson, J. L. (2020). Improved accuracy and efficiency of flood inundation mapping of low- , medium- , and high-flow events using the AutoRoute model. Natural Hazards and Earth System Sciences, 20(2), 625–641. https://doi.org/10.5194/nhess-20-625-2020
 
