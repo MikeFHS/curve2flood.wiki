@@ -1,0 +1,1 @@
+Here we detail how Curve2Flood estimates a flood inundation map. 
