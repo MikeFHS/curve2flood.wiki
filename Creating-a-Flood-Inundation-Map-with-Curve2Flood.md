@@ -9,6 +9,8 @@ Curve2Flood currently accepts using the [Automated Rating Curve (ARC) tools](htt
 
 These files contain pre-computed hydraulic outputs that provide Curve2Flood a means to convert streamflow or discharge into water depth and top-width. 
 
+These inputs are supplied to Curve2Flood by providing the 'Print_VDT_Database' and 'Print_Curve_File' arguments in your Curve2Flood input file. 
+
 ## Streamflow
 
 Curve2Flood requires the 'COMID_Flow_File' argument in its input file to simulate a flood inundation map. This points to a comma-separated value (CSV) file containing 
