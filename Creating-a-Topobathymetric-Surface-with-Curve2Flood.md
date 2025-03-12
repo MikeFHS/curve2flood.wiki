@@ -8,4 +8,12 @@ Curve2Flood needs the bathymetry raster, DEM, and a boundary to perform the smoo
 
 # Curve2Flood Boundary for Bathymetry
 
+There are several options available within Curve2Flood that we can use to create our bathymetry boundary. 
+
+## Land Cover Mask
+
+## Discharge Based Mask
+
+## Specified Depth Mask
+
 
