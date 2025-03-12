@@ -37,6 +37,14 @@ Curve2Flood will add all land use raster cells classified as water to our output
 
 The argument 'LAND_WaterValue' will provide Curve2Flood the pixel value in the 'LU_Raster_SameRes' raster that corresponds to water.
 
+# Flood Inundation Mapping Process
+Curve2Flood will query the VDT Database (default) or the Curvefile in order to determine the appropriate depth and top-width to match with the input streamflow. 
 
+The these top-width and depth values are used to estimate flood inundation. The depth and top-width assigned to each stream cell in the modeled area uses these values and inverse distance weighting to calculate water surface elevations. Water surface elevations at a raster cell that are greater than the elevation of the DEM at that cell are deemed to flooded by Curve2Flood. 
+
+The 'OutFLD' argument specifies where the output flood inundation raster will be stored. the 'OutFLD' raster will contain raster cell values between 0 and 100 that correspond to the percentage of streamflows that inundated that raster cell. A polygon geopackage of the same name will also be output by Curve2Flood.
+
+# References
+Follum, M. L., Vera, R., Tavakoly, A. A., & Gutenson, J. L. (2020). Improved accuracy and efficiency of flood inundation mapping of low- , medium- , and high-flow events using the AutoRoute model. Natural Hazards and Earth System Sciences, 20(2), 625–641. https://doi.org/10.5194/nhess-20-625-2020
 
 
