@@ -19,7 +19,7 @@ Curve2Flood requires at least one streamflow column in this file but can accept 
 
 Here is what an example 'COMID_Flow_File' looks like:
 
-![image](https://github.com/user-attachments/assets/1897aebe-4884-41d6-8a2e-a8a1580c3371)
+![image](https://github.com/user-attachments/assets/93c1fde0-8d80-4279-a1d9-be30fff9adb8)
 
 
 
