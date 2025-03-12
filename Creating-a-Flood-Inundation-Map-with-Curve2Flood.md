@@ -42,6 +42,8 @@ Curve2Flood will query the VDT Database (default) or the Curvefile in order to d
 
 The these top-width and depth values are used to estimate flood inundation. The depth and top-width assigned to each stream cell in the modeled area uses these values and inverse distance weighting to calculate water surface elevations. Water surface elevations at a raster cell that are greater than the elevation of the DEM at that cell are deemed to flooded by Curve2Flood. 
 
+Optionally providing Curve2Flood the 'StrmShp_File' input in the Curve2Flood input file will allow Curve2Flood to filter any isolated and erroneous flood inundation estimates that are not connected to the original flowline shapefile from which the streamflow estimate originate. The 'StrmShp_File' input is a path to the polyline stream shapefile that the hydrologic modeling used to estimate streamflow.
+
 The 'OutFLD' argument specifies where the output flood inundation raster will be stored. the 'OutFLD' raster will contain raster cell values between 0 and 100 that correspond to the percentage of streamflows that inundated that raster cell. A polygon geopackage of the same name will also be output by Curve2Flood.
 
 # References
