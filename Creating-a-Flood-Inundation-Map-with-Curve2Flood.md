@@ -29,3 +29,14 @@ The argument 'DEM_File' is required in the Curve2Flood input file and points Cur
 This is terrain that Curve2Flood will use to perform its flood inundation mapping. 
 
 ## Land Cover Dataset (Optional)
+We can optionally provide Curve2Flood a path to a land use raster that has the same grid as our input DEM file. 
+
+The argument 'LU_Raster_SameRes' points Curve2Flood to this *.tif file input. 
+
+Curve2Flood will add all land use raster cells classified as water to our output flood inundation map.
+
+The argument 'LAND_WaterValue' will provide Curve2Flood the pixel value in the 'LU_Raster_SameRes' raster that corresponds to water.
+
+
+
+
