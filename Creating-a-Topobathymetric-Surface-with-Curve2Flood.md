@@ -26,5 +26,9 @@ Curve2Flood can internally create a boundary for our bathymetry smoothing by sim
 Curve2Flood can internally create a boundary for our bathymetry smoothing by simulating inundation using a specified depth. To do this, the user must specify a 'Stream_File' and 'Set_Depth'. 'Stream_File' is a path to a rasterized stream network on which we are basing our bathymetry and topobathymetry. The values in the stream file correspond to the IDs for each stream reach.  'Set_Depth' is a float value that of the depth of water at the stream cell that we will use to simulate inundation extent. Optionally, we can change the 'TopWidthPlausibleLimit', as this is the top-width we will use to estimate inundation extent. Optionally, we can also add a 'LU_Raster_SameRes' argument that take our ARC land cover raster and add land cover classified as water to the flood mask we are creating in Curve2Flood. The 'COMID_Flow_File' contains COMID/streamflow pairs that will be used to simulate the resulting flood inundation. 
 
 # How Bathymetry is Smoothed into the DEM
-Once the boundary has been created, Curve2Flood can now smooth the bathymetry into the DEM. This is done using a inverse distance weighting approach that works to fill in the gaps of bathymetry data that are within our boundary. The result is a DEM that contains a smoothed topobathymetric profile. 
+Once the boundary has been created, Curve2Flood can now smooth the bathymetry into the DEM. This is done using a inverse distance weighting approach that works to fill in the gaps of bathymetry data that are within our boundary. The result is a DEM that contains a smoothed topobathymetric profile. Follum et al. (2023) describes in detail the process that Curve2Flood takes when creating a topobathymetric profile. 
+
+# References
+Follum, M. L., Scott, J. D., Lewis, J. W., Gutenson, J. L., Tavakoly, A. A., & Wahl, M. D. (2023). Towards a continental-scale riverine bathymetry dataset using readily-available data and simple hydraulic models. Journal of Hydrology, 623, 129769. https://doi.org/10.1016/j.jhydrol.2023.129769
+
 
