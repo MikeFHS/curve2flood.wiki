@@ -16,6 +16,8 @@ Adding the command `BathyWaterMask` to your Curve2Flood input file and specifyin
 One way to create this binary water mask is to take a land cover dataset and convert it to the binary water mask by selecting all water values in the land cover dataset. 
 
 ## Discharge Based Mask
+Curve2Flood can internally create a boundary for our bathymetry by simulating inundation using a specified discharge dataset. This is done in the same way that Curve2Flood creates a flood inundation map. To do this, the user must specify a 'COMID_Flow_File'
+
 
 ## Specified Depth Mask
 
