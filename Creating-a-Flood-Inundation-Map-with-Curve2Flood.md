@@ -21,8 +21,11 @@ Here is what an example 'COMID_Flow_File' looks like:
 
 ![image](https://github.com/user-attachments/assets/93c1fde0-8d80-4279-a1d9-be30fff9adb8)
 
-
-
 ## DEM/Topobathymetric Surface
+Here we can provide Curve2Flood either the original DEM we used when running ARC or the DEM that has been processed by [Curve2Flood](https://github.com/MikeFHS/curve2flood/wiki/Creating-a-Topobathymetric-Surface-with-Curve2Flood).
+
+The argument 'DEM_File' is required in the Curve2Flood input file and points Curve2Flood to the path where the DEM file is stored. 
+
+This is terrain that Curve2Flood will use to perform its flood inundation mapping. 
 
 ## Land Cover Dataset (Optional)
