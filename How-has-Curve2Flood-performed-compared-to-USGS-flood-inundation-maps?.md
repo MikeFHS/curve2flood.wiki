@@ -19,7 +19,7 @@ Where $$A_O$$ is the area of flooding from the USGS flood maps, $$A_S$$ is the a
 
 A low, median, and high-flow were selected to be modeled and compared at each USGS gage location, using the gage's rating curve. The values used are in the table below.
 
-| Location | Low Streamflow | Median Streamflow | High Streamflow
+| Location | Low Streamflow (cubic meters per second) | Median Streamflow (cubic meters per second) | High Streamflow (cubic meters per second) 
 | -------- | -------- | -------- | -------- |
 | White River at Spencer, Indiana (USGS Gage No. 03357000) | 164.0 | 577.7 | 2027.5 |
 | Muskingum River at McConnelsville, Ohio (USGS Gage No. 03150000) | 828.268 | 1764.137 | 3171.482 |
