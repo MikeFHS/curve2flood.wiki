@@ -19,6 +19,8 @@ Where $$A_O$$ is the area of flooding from the USGS flood maps, $$A_S$$ is the a
 
 A low, median, and high-flow were selected to be modeled and compared at each USGS gage location, using the gage's rating curve. The values used are in the table below. A baseflow was determined by taking the average annual flow from each USGS gage location.
 
+We used [the European Space Agency (ESA) WorldCover 2021](https://worldcover2021.esa.int/) for land cover that was used to estimate composite Manning's n values for ARC. We also added land cover classified as water to the resulting flood inundation maps from Curve2Flood.
+
 The high-flow was used to construct the ARC velocity, depth, and top-width database. In conjunction with [ARC's water surface elevation based bathymetry technique](https://github.com/MikeFHS/automated-rating-curve/wiki/Estimating-Bathymetry-in-ARC), the baseflow was used to estimate bathymetry. 
 
 | Location | Baseflow (cubic meters per second) | Low Streamflow (cubic meters per second) | Median Streamflow (cubic meters per second) | High Streamflow (cubic meters per second) 
@@ -28,7 +30,6 @@ The high-flow was used to construct the ARC velocity, depth, and top-width datab
 | Susquehanna River at Harrisburg, Pennsylvania (USGS Gage No. 01570500) | 987.375 | 4516.502 | 15306.264 | 36103.920 |
 | Saluda River near Greenville, South Carolina (USGS Gage No. 02162500) | 28 | 79.6 | 222.9 | 373.8 |
 | Medina River at Bandera, Texas (USGS Gage No. 08178880) | 3.725 | 67.075 | 1073.182 | 4203.812 |
-
 
 # Results
 ## F-Statistic
