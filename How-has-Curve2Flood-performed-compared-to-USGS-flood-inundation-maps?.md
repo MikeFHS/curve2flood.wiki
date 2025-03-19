@@ -17,7 +17,14 @@ $$Error Bias = A_V/A_U$$
 
 Where $$A_O$$ is the area of flooding from the USGS flood maps, $$A_S$$ is the area of flooding from the ARC-Curve2Flood simulation, $$A_A$$ is the area where both ARC-Curve2Flood and the USGS flood map show flooding, $$A_V$$ is the area where only the ARC-Curve2Flood shows flooding, and $$A_U$$ is the area where only the USGS flood map shows flooding.  
 
-A low, median, and high-flow were selected to be modeled and compared at each USGS gage location, using the gage's rating curve.
+A low, median, and high-flow were selected to be modeled and compared at each USGS gage location, using the gage's rating curve. The values used are in the table below.
+
+| Location | Low Streamflow | Median Streamflow | High Streamflow
+| -------- | -------- | -------- | -------- |
+| Row 1, Column 1 | Row 1, Column 2 | Row 1, Column 3 | Row 1, Column 3 |
+| Row 2, Column 1 | Row 2, Column 2 | Row 2, Column 3 | Row 1, Column 3 |
+| Row 2, Column 1 | Row 2, Column 2 | Row 2, Column 3 | Row 1, Column 3 |
+| Row 2, Column 1 | Row 2, Column 2 | Row 2, Column 3 | Row 1, Column 3 |
 
 [Group on Earth Observations Global Water Sustainability (GEOGLOWS) European Centre for Medium Range Weather Forecasts (ECMWF) Version 2 streamflows](https://geoglows.ecmwf.int/) were used to initially construct the ARC database and bathymetry. Maximum streamflows used to construct the ARC databases were adjusted to the maximum streamflow on the USGS rating curve, if they were greater than 1.5x the maximum daily streamflow in the GEOGLOWS-ECMWF reanalysis dataset. Baseflows used to estimate bathymetry were the 50th percentile streamflow in the GEOGLOWS-ECMWF flow duration curves.
 
