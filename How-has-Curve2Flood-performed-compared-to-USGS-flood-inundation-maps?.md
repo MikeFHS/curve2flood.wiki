@@ -4,8 +4,10 @@ For this test, we used [ARC version 0.2.0](https://github.com/MikeFHS/automated-
 
 Similar to Follum et al. (2020), we used the F-Statistic statistic (Bates and De Roo, 2000) and error bias (Wing et al., 2017) to compare the USGS FIM to the ARC-Curve2Flood FIM. 
 
-$$F-Statistic = 100(A_Acc/(A_Obs + A_Sim − A_Acc))$$
-$$Error Bias = A_Over/A_Under$$
+$$F-Statistic = 100(A_A/(A_O + A_S − A_A))$$
+$$Error Bias = A_V/A_U$$
+
+Where $$A_O$$ is the area of flooding from the USGS flood maps, $$A_S$$ is the area of flooding from the ARC-Curve2Flood simulation, $$A_A is the area where both ARC-Curve2Flood and the USGS flood map show flooding, $$A_V$$ is the area where only the ARC-Curve2Flood shows flooding, and $$A_U$$ is the area where only the USGS flood map shows flooding.  
 
 
 # Test Cases
