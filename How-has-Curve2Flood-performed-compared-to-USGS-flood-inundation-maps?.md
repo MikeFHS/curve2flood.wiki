@@ -31,7 +31,11 @@ The high-flow was used to construct the ARC velocity, depth, and top-width datab
 
 
 # Results
+## F-Statistic
+![image](https://github.com/user-attachments/assets/7c74c2e4-f779-46ec-b8b0-e674739164b7)
 
+## Error Bias
+![image](https://github.com/user-attachments/assets/a11283c4-cb3a-4f09-a825-d9e9c752864c)
 
 
 # References
