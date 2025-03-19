@@ -2,7 +2,11 @@ This webpage documents several test cases where the [Automated Rating Curve (ARC
 
 For this test, we used [ARC version 0.2.0](https://github.com/MikeFHS/automated-rating-curve/releases/tag/v0.2.0) and Curve2Flood version 0.1.4.
 
-We used the F-Statistic statistic (Bates and De Roo, 2000) and error bias (Wing et al., 2017) to compare the USGS FIM to the ARC-Curve2Flood FIM.  
+We used the F-Statistic statistic (Bates and De Roo, 2000) and error bias (Wing et al., 2017) to compare the USGS FIM to the ARC-Curve2Flood FIM. 
+
+$$F-Statistic = 100(A_Acc/(A_Obs + A_Sim − A_Acc))$$
+$$Error Bias = A_Over/A_Under$$
+
 
 # Test Cases
 1. White River at Spencer, Indiana (USGS Gage No. 03357000)
