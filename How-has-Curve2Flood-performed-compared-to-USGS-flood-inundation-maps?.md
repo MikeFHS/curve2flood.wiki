@@ -11,11 +11,11 @@ Where $$A_O$$ is the area of flooding from the USGS flood maps, $$A_S$$ is the a
 
 
 # Test Cases
-1. White River at Spencer, Indiana (USGS Gage No. 03357000)
-2. Muskingum River at McConnelsville, Ohio (USGS Gage No. 03150000)
-3. Susquehanna River at Harrisburg, Pennsylvania (USGS Gage No. 01570500)
-4. Saluda River near Greenville, South Carolina (USGS Gage No. 02162500)
-5. Medina River at Bandera, Texas (USGS Gage No. 08178880)
+1. [White River at Spencer, Indiana (USGS Gage No. 03357000)](https://fim.wim.usgs.gov/fim/?site_no=03357000)
+2. [Muskingum River at McConnelsville, Ohio (USGS Gage No. 03150000)](https://fim.wim.usgs.gov/fim/?site_no=03150000)
+3. [Susquehanna River at Harrisburg, Pennsylvania (USGS Gage No. 01570500)](https://fim.wim.usgs.gov/fim/?site_no=01570500)
+4. [Saluda River near Greenville, South Carolina (USGS Gage No. 02162500)](https://fim.wim.usgs.gov/fim/?site_no=02162500)
+5. [Medina River at Bandera, Texas (USGS Gage No. 08178880)](https://fim.wim.usgs.gov/fim/?site_no=08178880)
 
 # References
 Bates, P. D., & de Roo, A. P. J. (2000). A simple raster-based model for flood inundation simulation. Journal of Hydrology, 236, 54–77. https://doi.org/10.1016/S0022-1694(00)00278-X
