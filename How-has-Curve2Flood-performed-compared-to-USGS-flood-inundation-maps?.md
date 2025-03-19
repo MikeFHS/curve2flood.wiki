@@ -1,5 +1,9 @@
 This webpage documents several test cases where the [Automated Rating Curve (ARC) software](https://github.com/MikeFHS/automated-rating-curve) was used to estimate hydraulic parameters that were passed to the Curve2Flood software to map flood inundation. We refer to these simulations as ARC-Curve2Flood simulations. The resulting flood inundation maps were compared to flood inundation maps created by local hydraulic models developed specifically for the test locations by the U. S. Geological Survey (USGS). A low, median, and high flow event were simulated for each test case.
 
+For this test, we used [ARC version 0.2.0](https://github.com/MikeFHS/automated-rating-curve/releases/tag/v0.2.0) and Curve2Flood version 0.1.4.
+
+We used the F-Statistic statistic (Bates and De Roo, 2000) to compare the USGS FIM to the ARC-Curve2Flood FIM.  
+
 Test Cases
 1. White River at Spencer, Indiana (USGS Gage No. 03357000)
 2. Muskingum River at Mcconnelsville, Ohio (USGS Gage No. 03150000)
@@ -7,5 +11,7 @@ Test Cases
 4. Saluda River near Greenville, South Carolina (USGS Gage No. 02162500)
 5. Medina River at Bandera, Texas (USGS Gage No. 08178880)
 
+# References
+Bates, P. D., & de Roo, A. P. J. (2000). A simple raster-based model for flood inundation simulation. Journal of Hydrology, 236, 54–77. https://doi.org/10.1016/S0022-1694(00)00278-X
 
 
