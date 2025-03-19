@@ -17,7 +17,9 @@ $$Error Bias = A_V/A_U$$
 
 Where $$A_O$$ is the area of flooding from the USGS flood maps, $$A_S$$ is the area of flooding from the ARC-Curve2Flood simulation, $$A_A$$ is the area where both ARC-Curve2Flood and the USGS flood map show flooding, $$A_V$$ is the area where only the ARC-Curve2Flood shows flooding, and $$A_U$$ is the area where only the USGS flood map shows flooding.  
 
-A low, median, and high-flow were selected to be modeled and compared at each USGS gage location, using the gage's rating curve. The values used are in the table below.
+A low, median, and high-flow were selected to be modeled and compared at each USGS gage location, using the gage's rating curve. The values used are in the table below. A baseflow was determined by taking the average annual flow from each USGS gage location.
+
+The high-flow was used to construct the ARC velocity, depth, and top-width database. In conjunction with [ARC's water surface elevation based bathymetry technique](https://github.com/MikeFHS/automated-rating-curve/wiki/Estimating-Bathymetry-in-ARC), the baseflow was used to estimate bathymetry. 
 
 | Location | Low Streamflow (cubic meters per second) | Median Streamflow (cubic meters per second) | High Streamflow (cubic meters per second) 
 | -------- | -------- | -------- | -------- |
@@ -27,7 +29,6 @@ A low, median, and high-flow were selected to be modeled and compared at each US
 | Saluda River near Greenville, South Carolina (USGS Gage No. 02162500) | 79.6 | 222.9 | 373.8 |
 | Medina River at Bandera, Texas (USGS Gage No. 08178880) | 67.075 | 1073.182 | 4203.812 |
 
-[Group on Earth Observations Global Water Sustainability (GEOGLOWS) European Centre for Medium Range Weather Forecasts (ECMWF) Version 2 streamflows](https://geoglows.ecmwf.int/) were used to initially construct the ARC database and bathymetry. Maximum streamflows used to construct the ARC databases were adjusted to the maximum streamflow on the USGS rating curve, if they were greater than 1.5x the maximum daily streamflow in the GEOGLOWS-ECMWF reanalysis dataset. Baseflows used to estimate bathymetry were the 50th percentile streamflow in the GEOGLOWS-ECMWF flow duration curves.
 
 # Results
 
