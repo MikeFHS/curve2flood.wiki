@@ -21,13 +21,13 @@ A low, median, and high-flow were selected to be modeled and compared at each US
 
 The high-flow was used to construct the ARC velocity, depth, and top-width database. In conjunction with [ARC's water surface elevation based bathymetry technique](https://github.com/MikeFHS/automated-rating-curve/wiki/Estimating-Bathymetry-in-ARC), the baseflow was used to estimate bathymetry. 
 
-| Location | Low Streamflow (cubic meters per second) | Median Streamflow (cubic meters per second) | High Streamflow (cubic meters per second) 
+| Location | Baseflow (cubic meters per second) | Low Streamflow (cubic meters per second) | Median Streamflow (cubic meters per second) | High Streamflow (cubic meters per second) 
 | -------- | -------- | -------- | -------- |
-| White River at Spencer, Indiana (USGS Gage No. 03357000) | 164.0 | 577.7 | 2027.5 |
-| Muskingum River at McConnelsville, Ohio (USGS Gage No. 03150000) | 828.268 | 1764.137 | 3171.482 |
-| Susquehanna River at Harrisburg, Pennsylvania (USGS Gage No. 01570500) | 4516.502 | 15306.264 | 36103.920 |
-| Saluda River near Greenville, South Carolina (USGS Gage No. 02162500) | 79.6 | 222.9 | 373.8 |
-| Medina River at Bandera, Texas (USGS Gage No. 08178880) | 67.075 | 1073.182 | 4203.812 |
+| White River at Spencer, Indiana (USGS Gage No. 03357000) | 83.9 | 164.0 | 577.7 | 2027.5 |
+| Muskingum River at McConnelsville, Ohio (USGS Gage No. 03150000) | 207.647 | 828.268 | 1764.137 | 3171.482 |
+| Susquehanna River at Harrisburg, Pennsylvania (USGS Gage No. 01570500) | 987.375 | 4516.502 | 15306.264 | 36103.920 |
+| Saluda River near Greenville, South Carolina (USGS Gage No. 02162500) | 28 | 79.6 | 222.9 | 373.8 |
+| Medina River at Bandera, Texas (USGS Gage No. 08178880) | 3.725 | 67.075 | 1073.182 | 4203.812 |
 
 
 # Results
