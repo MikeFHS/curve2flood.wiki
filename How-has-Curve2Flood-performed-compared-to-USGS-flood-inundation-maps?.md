@@ -42,6 +42,8 @@ The high-flow was used to construct the ARC velocity, depth, and top-width datab
 ![image](https://github.com/user-attachments/assets/7c74c2e4-f779-46ec-b8b0-e674739164b7)
 
 ## Error Bias
+Error bias magnitude for ARC-Curve2Flood ranged from 0.19-3402080.84. Ranges for AutoRoute-FloodSpreader in Follum et al. (2020) ranged from 0.09-10.97. This indicates a general tendency for the ARC-Curve2Flood results to have a higher over-prediction bias that those reported in Follum et al. (2020). However, the higher over-prediction bias is generally concentrated on the Muskingum River at Mcconnelsville, Ohio (USGS Gage No. 03150000) and Susquehanna River at Harrisburg, Pennsylvania (USGS Gage No. 01570500) test cases.
+
 ![image](https://github.com/user-attachments/assets/a11283c4-cb3a-4f09-a825-d9e9c752864c)
 
 
