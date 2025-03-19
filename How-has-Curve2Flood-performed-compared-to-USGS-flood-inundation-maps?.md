@@ -2,7 +2,7 @@ This webpage documents several test cases where the [Automated Rating Curve (ARC
 
 For this test, we used [ARC version 0.2.0](https://github.com/MikeFHS/automated-rating-curve/releases/tag/v0.2.0) and Curve2Flood version 0.1.4.
 
-We used the F-Statistic statistic (Bates and De Roo, 2000) and error bias (Wing et al., 2017) to compare the USGS FIM to the ARC-Curve2Flood FIM. 
+Similar to Follum et al. (2020), we used the F-Statistic statistic (Bates and De Roo, 2000) and error bias (Wing et al., 2017) to compare the USGS FIM to the ARC-Curve2Flood FIM. 
 
 $$F-Statistic = 100(A_Acc/(A_Obs + A_Sim − A_Acc))$$
 $$Error Bias = A_Over/A_Under$$
@@ -17,6 +17,8 @@ $$Error Bias = A_Over/A_Under$$
 
 # References
 Bates, P. D., & de Roo, A. P. J. (2000). A simple raster-based model for flood inundation simulation. Journal of Hydrology, 236, 54–77. https://doi.org/10.1016/S0022-1694(00)00278-X
+
+Follum, M. L., Vera, R., Tavakoly, A. A., & Gutenson, J. L. (2020). Improved accuracy and efficiency of flood inundation mapping of low- , medium- , and high-flow events using the AutoRoute model. Natural Hazards and Earth System Sciences, 20(2), 625–641. https://doi.org/10.5194/nhess-20-625-2020
 
 Wing, O. E. J., Bates, P. D., Sampson, C. C., Smith, A. M., Johnson, K. A., & Erickson, T. A. (2017). Validation of a 30 m resolution flood hazard model of the conterminous United States. Water Resources Research, 53(9), 7968–7986. https://doi.org/10.1002/2017WR020917
 
