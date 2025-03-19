@@ -21,10 +21,11 @@ A low, median, and high-flow were selected to be modeled and compared at each US
 
 | Location | Low Streamflow | Median Streamflow | High Streamflow
 | -------- | -------- | -------- | -------- |
-| Row 1, Column 1 | Row 1, Column 2 | Row 1, Column 3 | Row 1, Column 3 |
-| Row 2, Column 1 | Row 2, Column 2 | Row 2, Column 3 | Row 1, Column 3 |
-| Row 2, Column 1 | Row 2, Column 2 | Row 2, Column 3 | Row 1, Column 3 |
-| Row 2, Column 1 | Row 2, Column 2 | Row 2, Column 3 | Row 1, Column 3 |
+| White River at Spencer, Indiana (USGS Gage No. 03357000) | 164.0 | 577.7 | 2027.5 |
+| Muskingum River at McConnelsville, Ohio (USGS Gage No. 03150000) | 828.268 | 1764.137 | 3171.482 |
+| Susquehanna River at Harrisburg, Pennsylvania (USGS Gage No. 01570500) | 4516.502 | 15306.264 | 36103.920 |
+| Saluda River near Greenville, South Carolina (USGS Gage No. 02162500) | 79.6 | 222.9 | 373.8 |
+| Medina River at Bandera, Texas (USGS Gage No. 08178880) | 67.075 | 1073.182 | 4203.812 |
 
 [Group on Earth Observations Global Water Sustainability (GEOGLOWS) European Centre for Medium Range Weather Forecasts (ECMWF) Version 2 streamflows](https://geoglows.ecmwf.int/) were used to initially construct the ARC database and bathymetry. Maximum streamflows used to construct the ARC databases were adjusted to the maximum streamflow on the USGS rating curve, if they were greater than 1.5x the maximum daily streamflow in the GEOGLOWS-ECMWF reanalysis dataset. Baseflows used to estimate bathymetry were the 50th percentile streamflow in the GEOGLOWS-ECMWF flow duration curves.
 
