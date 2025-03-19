@@ -14,4 +14,6 @@ We used the F-Statistic statistic (Bates and De Roo, 2000) and error bias (Wing 
 # References
 Bates, P. D., & de Roo, A. P. J. (2000). A simple raster-based model for flood inundation simulation. Journal of Hydrology, 236, 54–77. https://doi.org/10.1016/S0022-1694(00)00278-X
 
+Wing, O. E. J., Bates, P. D., Sampson, C. C., Smith, A. M., Johnson, K. A., & Erickson, T. A. (2017). Validation of a 30 m resolution flood hazard model of the conterminous United States. Water Resources Research, 53(9), 7968–7986. https://doi.org/10.1002/2017WR020917
+
 
