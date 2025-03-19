@@ -1,5 +1,13 @@
 This webpage documents several test cases where the [Automated Rating Curve (ARC) software](https://github.com/MikeFHS/automated-rating-curve) was used to estimate hydraulic parameters that were passed to the Curve2Flood software to map flood inundation. We refer to these simulations as ARC-Curve2Flood simulations. The resulting flood inundation maps were compared to flood inundation maps created by local hydraulic models developed specifically for the test locations by the U. S. Geological Survey (USGS). A low, median, and high flow event were simulated for each test case.
 
+# Test Cases
+1. [White River at Spencer, Indiana (USGS Gage No. 03357000)](https://fim.wim.usgs.gov/fim/?site_no=03357000)
+2. [Muskingum River at McConnelsville, Ohio (USGS Gage No. 03150000)](https://fim.wim.usgs.gov/fim/?site_no=03150000)
+3. [Susquehanna River at Harrisburg, Pennsylvania (USGS Gage No. 01570500)](https://fim.wim.usgs.gov/fim/?site_no=01570500)
+4. [Saluda River near Greenville, South Carolina (USGS Gage No. 02162500)](https://fim.wim.usgs.gov/fim/?site_no=02162500)
+5. [Medina River at Bandera, Texas (USGS Gage No. 08178880)](https://fim.wim.usgs.gov/fim/?site_no=08178880)
+
+# Methods
 For this test, we used [ARC version 0.2.0](https://github.com/MikeFHS/automated-rating-curve/releases/tag/v0.2.0) and Curve2Flood version 0.1.4.
 
 Similar to Follum et al. (2020), we used the F-Statistic statistic (Bates and De Roo, 2000) and error bias (Wing et al., 2017) to compare the USGS FIM to the ARC-Curve2Flood FIM. 
@@ -9,13 +17,6 @@ $$Error Bias = A_V/A_U$$
 
 Where $$A_O$$ is the area of flooding from the USGS flood maps, $$A_S$$ is the area of flooding from the ARC-Curve2Flood simulation, $$A_A$$ is the area where both ARC-Curve2Flood and the USGS flood map show flooding, $$A_V$$ is the area where only the ARC-Curve2Flood shows flooding, and $$A_U$$ is the area where only the USGS flood map shows flooding.  
 
-
-# Test Cases
-1. [White River at Spencer, Indiana (USGS Gage No. 03357000)](https://fim.wim.usgs.gov/fim/?site_no=03357000)
-2. [Muskingum River at McConnelsville, Ohio (USGS Gage No. 03150000)](https://fim.wim.usgs.gov/fim/?site_no=03150000)
-3. [Susquehanna River at Harrisburg, Pennsylvania (USGS Gage No. 01570500)](https://fim.wim.usgs.gov/fim/?site_no=01570500)
-4. [Saluda River near Greenville, South Carolina (USGS Gage No. 02162500)](https://fim.wim.usgs.gov/fim/?site_no=02162500)
-5. [Medina River at Bandera, Texas (USGS Gage No. 08178880)](https://fim.wim.usgs.gov/fim/?site_no=08178880)
 
 # References
 Bates, P. D., & de Roo, A. P. J. (2000). A simple raster-based model for flood inundation simulation. Journal of Hydrology, 236, 54–77. https://doi.org/10.1016/S0022-1694(00)00278-X
