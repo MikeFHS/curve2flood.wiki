@@ -29,6 +29,10 @@ A low, median, and high-flow were selected to be modeled and compared at each US
 
 [Group on Earth Observations Global Water Sustainability (GEOGLOWS) European Centre for Medium Range Weather Forecasts (ECMWF) Version 2 streamflows](https://geoglows.ecmwf.int/) were used to initially construct the ARC database and bathymetry. Maximum streamflows used to construct the ARC databases were adjusted to the maximum streamflow on the USGS rating curve, if they were greater than 1.5x the maximum daily streamflow in the GEOGLOWS-ECMWF reanalysis dataset. Baseflows used to estimate bathymetry were the 50th percentile streamflow in the GEOGLOWS-ECMWF flow duration curves.
 
+# Results
+
+
+
 # References
 Bates, P. D., & de Roo, A. P. J. (2000). A simple raster-based model for flood inundation simulation. Journal of Hydrology, 236, 54–77. https://doi.org/10.1016/S0022-1694(00)00278-X
 
