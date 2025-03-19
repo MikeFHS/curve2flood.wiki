@@ -32,6 +32,13 @@ The high-flow was used to construct the ARC velocity, depth, and top-width datab
 
 # Results
 ## F-Statistic
+- F-Statistic values for the ARC-Curve2Flood simulations are of a similar magnitude to those found in Follum et al. (2020) for AutoRoute-FloodSpreader simulations but we observed a general trend of improvement.
+- F-Statistic values for ARC-Curve2Flood ranged from 40.93-94.34. Ranges for AutoRoute-FloodSpreader in Follum et al. (2020) ranged from 39.3-93.5.
+- Saluda River near Greenville, South Carolina (USGS Gage No. 02162500)
+  - F-Statistics for both ARC-Curve2Flood were slightly higher than those reported in Follum et al. (2020) for AutoRoute-FloodSpreader for the same location using AutoRoute-FloodSpreader.
+- White River at Spencer, Indiana (USGS Gage No. 03357000)
+  - Except for the median flow scenario in the ARC-Curve2Flood results, F-Statistics for were slightly higher that those reported in Follum et al.(2020) for the same location using AutoRoute-FloodSpreader.
+
 ![image](https://github.com/user-attachments/assets/7c74c2e4-f779-46ec-b8b0-e674739164b7)
 
 ## Error Bias
