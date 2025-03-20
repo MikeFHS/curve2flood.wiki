@@ -8,7 +8,7 @@ This webpage documents several test cases where the [Automated Rating Curve (ARC
 5. [Medina River at Bandera, Texas (USGS Gage No. 08178880)](https://fim.wim.usgs.gov/fim/?site_no=08178880)
 
 # Methods
-For this test, we used [ARC version 0.2.0](https://github.com/MikeFHS/automated-rating-curve/releases/tag/v0.2.0) and Curve2Flood version 0.1.4.
+For this test, we used [ARC version 0.2.0](https://github.com/MikeFHS/automated-rating-curve/releases/tag/v0.2.0) and [Curve2Flood version 0.1.4](https://github.com/MikeFHS/curve2flood/releases/tag/v0.1.4).
 
 Similar to Follum et al. (2020), we used the F-Statistic statistic (Bates and De Roo, 2000) and error bias (Wing et al., 2017) to compare the USGS FIM to the ARC-Curve2Flood FIM. 
 
@@ -19,7 +19,15 @@ Where $$A_O$$ is the area of flooding from the USGS flood maps, $$A_S$$ is the a
 
 A low, median, and high-flow were selected to be modeled and compared at each USGS gage location, using the gage's rating curve. The values used are in the table below. A baseflow was determined by taking the average annual flow from each USGS gage location.
 
-We used [the European Space Agency (ESA) WorldCover 2021](https://worldcover2021.esa.int/) for land cover that was used to estimate composite Manning's n values for ARC. We also added land cover classified as water to the resulting flood inundation maps from Curve2Flood.
+We used [the European Space Agency (ESA) WorldCover 2021](https://worldcover2021.esa.int/) for land cover that was used to estimate composite Manning's n values for ARC. We also added land cover classified as water to the resulting flood inundation maps from Curve2Flood. Here are the roughness coefficients we used for each land cover type in the ESA WorldCover 2021 data.
+
+| Land Cover Type | Manning's n value
+| -------- | -------- | 
+| White River at Spencer, Indiana (USGS Gage No. 03357000) | 83.9 | 
+| Muskingum River at McConnelsville, Ohio (USGS Gage No. 03150000) | 207.647 |
+| Susquehanna River at Harrisburg, Pennsylvania (USGS Gage No. 01570500) | 987.375 |
+| Saluda River near Greenville, South Carolina (USGS Gage No. 02162500) | 28 | 
+| Medina River at Bandera, Texas (USGS Gage No. 08178880) | 3.725 |
 
 The high-flow was used to construct the ARC velocity, depth, and top-width database. In conjunction with [ARC's water surface elevation based bathymetry technique](https://github.com/MikeFHS/automated-rating-curve/wiki/Estimating-Bathymetry-in-ARC), the baseflow was used to estimate bathymetry. 
 
