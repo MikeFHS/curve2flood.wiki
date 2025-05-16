@@ -22,7 +22,7 @@ Here is a table explaining what each of the different arguments do when you run 
 | `FloodLocalOnly`                             | Optional          | `bool`     | `False`   | Alternate key for the local flood flag.                                                             |
 | `BathyWaterMask`                             | Optional          | `str`      | `""`      | Raster mask indicating where bathymetry water cells exist.                                          |
 | `BATHY_Out_File`                             | Optional          | `str`      | `""`      | Output path for bathymetry file output from the [Automated Rating Curve (ARC)](https://github.com/MikeFHS/automated-rating-curve) tool.                                               |
-| `FSOutBATHY`                                 | Optional          | `str`      | `""`      | Output path for flood‐spreader (FS) bathymetry results.                                             |
+| `FSOutBATHY`                                 | Optional          | `str`      | `""`      | Output path for Curve2Flood topobathymetric results that combine ARC bathymetry with the DEM data.                                             |
 | `Flood_WaterLC_and_STRM_Cells`               | Optional          | `bool`     | `False`   | If `True`, always flood cells flagged as water in LC or stream rasters.                             |
 | `LAND_WaterValue`                            | Optional          | `int`      | `80`      | The numeric value in the land‐use raster that represents water.                                     |
 | `Bathy_Use_Banks`                            | Optional          | `bool`     | `False`   | If `True`, incorporate bank elevations when computing bathymetry.                                   |
