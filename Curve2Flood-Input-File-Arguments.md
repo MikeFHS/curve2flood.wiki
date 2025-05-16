@@ -21,7 +21,7 @@ Here is a table explaining what each of the different arguments do when you run 
 | `LocalFloodOption`                           | Optional          | `bool`     | `False`   | Enable “local flood” option around each stream cell.                                                |
 | `FloodLocalOnly`                             | Optional          | `bool`     | `False`   | Alternate key for the local flood flag.                                                             |
 | `BathyWaterMask`                             | Optional          | `str`      | `""`      | Raster mask indicating where bathymetry water cells exist.                                          |
-| `BATHY_Out_File`                             | Optional          | `str`      | `""`      | Output path for bathymetry file derived from AR data.                                               |
+| `BATHY_Out_File`                             | Optional          | `str`      | `""`      | Output path for bathymetry file output from the [Automated Rating Curve (ARC)](https://github.com/MikeFHS/automated-rating-curve) tool.                                               |
 | `FSOutBATHY`                                 | Optional          | `str`      | `""`      | Output path for flood‐spreader (FS) bathymetry results.                                             |
 | `Flood_WaterLC_and_STRM_Cells`               | Optional          | `bool`     | `False`   | If `True`, always flood cells flagged as water in LC or stream rasters.                             |
 | `LAND_WaterValue`                            | Optional          | `int`      | `80`      | The numeric value in the land‐use raster that represents water.                                     |
