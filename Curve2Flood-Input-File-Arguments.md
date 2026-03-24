@@ -17,11 +17,6 @@
 | Print_Curve_File | Optional | str | `""` | Path to a curve‐parameter file for depth/top‐width lookups. |
 | LU_Manning_n | Optional | str | `""` | Manning’s n table file for land‐use classes. |
 | Use_FLDPLN_Model | Optional | bool | `False` | Enable FLDPLN behavior when set to true/yes/1. |
-| FLDPLN_fldmn | Optional | float | `0.01` | FLDPLN minimum floodplain parameter. |
-| FLDPLN_fldmx | Optional | float | `3.0` | FLDPLN maximum floodplain parameter. |
-| FLDPLN_dh | Optional | float | `0.5` | FLDPLN vertical increment parameter. |
-| FLDPLN_mxht0 | Optional | float | `0.0` | FLDPLN maximum height offset parameter. |
-| FLDPLN_ssflg | Optional | str | `""` | FLDPLN steady‐state flag (string parsed in core). |
 | Q_Fraction | Optional | float | `1.0` | Fraction of peak flow to apply (e.g. baseflow multiplier). |
 | TopWidthPlausibleLimit | Optional | float | `1000.0` | Maximum plausible top width (map units) to consider in flood spread. |
 | TW_MultFact | Optional | float | `3.0` | Multiplier for top‐width when building weight masks. |
