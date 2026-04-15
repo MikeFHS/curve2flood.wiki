@@ -23,11 +23,17 @@ We used [the European Space Agency (ESA) WorldCover 2021](https://worldcover2021
 
 | Land Cover Type | Manning's n value
 | -------- | -------- | 
-| White River at Spencer, Indiana (USGS Gage No. 03357000) | 83.9 | 
-| Muskingum River at McConnelsville, Ohio (USGS Gage No. 03150000) | 207.647 |
-| Susquehanna River at Harrisburg, Pennsylvania (USGS Gage No. 01570500) | 987.375 |
-| Saluda River near Greenville, South Carolina (USGS Gage No. 02162500) | 28 | 
-| Medina River at Bandera, Texas (USGS Gage No. 08178880) | 3.725 |
+| Tree Cover | 0.120 | 
+| Shrubland | 0.050 |
+| Grassland | 0.030 |
+| Cropland | 0.035 | 
+| Builtup | 0.075 |
+| Bare | 0.030 |
+| SnowIce | 0.030 |
+| Water | 0.030 |
+| Emergent_Herb_Wet | 0.100 |
+| Mangroves | 0.100 |
+| MossLichen | 0.100 |
 
 The high-flow was used to construct the ARC velocity, depth, and top-width database. In conjunction with [ARC's water surface elevation based bathymetry technique](https://github.com/MikeFHS/automated-rating-curve/wiki/Estimating-Bathymetry-in-ARC), the baseflow was used to estimate bathymetry. 
 
